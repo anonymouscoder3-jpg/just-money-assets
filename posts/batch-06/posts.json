@@ -5,13 +5,14 @@
   "day": "Dec 6",
   "topic": "paycheck",
   "theme": "dark",
-  "card": "PAYDAY: $1,400\n\n48 HOURS LATER, ALREADY GONE:\n\nHalf of rent: $400\nCar insurance: $95\nGroceries: $120\nPhone: $40\nStreaming + apps: $25\n\nTotal: $680. Almost HALF.\n\nSurvey of 2,000 U.S. workers: 48% of a paycheck is spent within 2 days.",
+  "card": "PAYDAY.\n\n48 HOURS LATER.\n\nHALF OF IT IS GONE.\n\nA survey of 2,000 U.S. workers found the average paycheck is 48% spent within two days of payday.",
   "caption": "Two days. That's how long half a paycheck lasts for the average worker.\n\nA Talker Research survey of 2,000 employed Americans found 48% of a paycheck is spent within 48 hours of payday. More than a third goes in the first 12 hours.\n\nHere's what that looks like on a $1,400 biweekly check:\n• Half of rent on autopay: $400\n• Car insurance: $95\n• Groceries: $120\n• Phone: $40\n• Streaming and apps: $25\nTotal: $680. Almost half, and nothing fun yet.\n\nThe twist: most of it isn't \"blowing money.\" More than half of people say they cover groceries and necessities first, and almost half pay bills due that same week. Only 28% move money to savings right away.\n\nWays to make the other half last:\n1. Move bill due dates so they don't all land on one payday\n2. Send savings out first, even $25, before the bills hit\n3. Split rent across two paychecks if the landlord allows it\n4. Check the balance on day 3, not day 13\n\nIs it blowing money, or is it just survival now? What takes your paycheck first?\n\n#Paycheck #CostOfLiving #Budgeting",
   "source": "LOG OUT bored. sign IN, Dec 4 2026 (44k likes, 3.1k comments)",
   "changes": "Survey stat kept; new $1,400 paycheck math; 'young workers' changed to 'average worker'",
   "check": "Talker Research/EarnIn survey of 2,000 employed Americans: 48% of paycheck spent within 48 hours, over a third in 12 hours, 28% save first (talkerresearch.com, studyfinds.com). Original framed it as young workers only; the stat is for all workers (millennials spend fastest).",
   "slug": "payday",
-  "file": "jm-b06-001-payday.png"
+  "file": "jm-b06-001-payday.png",
+  "status": "posted (live), original card kept"
  },
  {
   "n": 2,
@@ -53,7 +54,7 @@
   "changes": "New two-panel framing, added $5,000 example and the order of steps",
   "check": "Average card APRs: Bankrate 19.71% (Nov 2026), LendingTree new offers 23.96%; 22% is within that range. $5,000 x 22% / 12 = $92/mo interest.",
   "slug": "invest-or-pay-off-debt-first",
-  "file": "jm-b06-004-invest-or-pay-off-debt-first.png"
+  "file": "jm-b06-004-invest-or-pay-off-debt-first-v2.png"
  },
  {
   "n": 5,
@@ -81,7 +82,7 @@
   "changes": "Original's $77,281 personal story replaced with a generic $18,000 example; no first person",
   "check": "No hard stats; 3 to 6 months emergency fund is standard guidance",
   "slug": "debt-free-and-still-budgeting",
-  "file": "jm-b06-006-debt-free-and-still-budgeting.png"
+  "file": "jm-b06-006-debt-free-and-still-budgeting-v2.png"
  },
  {
   "n": 7,
@@ -95,7 +96,7 @@
   "changes": "Crockpot metaphor saved for Dec 13 to avoid a duplicate; this version leads with the millionaire study numbers",
   "check": "Ramsey Solutions National Study of Millionaires (10,000 respondents): 8 of 10 invested in company 401(k); 79% no inheritance; 3 of 4 cite regular consistent investing (ramseysolutions.com).",
   "slug": "how-most-millionaires-actually-got-there",
-  "file": "jm-b06-007-how-most-millionaires-actually-got-there.png"
+  "file": "jm-b06-007-how-most-millionaires-actually-got-there-v2.png"
  },
  {
   "n": 8,
@@ -207,7 +208,7 @@
   "changes": "Steps reworded; $5,000 three-card example added",
   "check": "No hard stats; snowball vs avalanche descriptions are standard",
   "slug": "debt-free-in-4-steps",
-  "file": "jm-b06-015-debt-free-in-4-steps.png"
+  "file": "jm-b06-015-debt-free-in-4-steps-v2.png"
  },
  {
   "n": 16,
@@ -221,7 +222,7 @@
   "changes": "Carousel turned into a 3-step card; added holiday debt stat",
   "check": "The College Investor Holiday Debt Survey 2026 (600 adults): 38% still paying off last holiday season.",
   "slug": "december-money-plan",
-  "file": "jm-b06-016-december-money-plan.png"
+  "file": "jm-b06-016-december-money-plan-v2.png"
  },
  {
   "n": 17,
@@ -235,7 +236,7 @@
   "changes": "Photo replaced with an itemized $187 receipt; store-neutral",
   "check": "BLS average prices Oct 2026: eggs $2.32/dozen, ground beef $6.75/lb, coffee $9.25/lb (via BLS-sourced trackers). Line items sum to $187.",
   "slug": "this-receipt-is-187",
-  "file": "jm-b06-017-this-receipt-is-187.png"
+  "file": "jm-b06-017-this-receipt-is-187-v2.png"
  },
  {
   "n": 18,
@@ -249,7 +250,7 @@
   "changes": "Reworded into 3 points with dollar specifics; added compound math",
   "check": "Math: $25/mo at 8% for 47 yrs (18 to 65) = $155,309. Loan-to-salary rule is a common guideline, not a law.",
   "slug": "money-advice-for-18-year-olds",
-  "file": "jm-b06-018-money-advice-for-18-year-olds.png"
+  "file": "jm-b06-018-money-advice-for-18-year-olds-v2.png"
  },
  {
   "n": 19,
@@ -263,7 +264,7 @@
   "changes": "Math added; match and 0% exceptions added",
   "check": "Math: $20,000 x 22% / 12 = $367/mo interest; $200 x 8% / 12 = ~$1.33/mo per contribution, ~$16/mo growth on a year's $2,400 balance. 22% within current APR range (Bankrate/LendingTree).",
   "slug": "connor-vs-zach",
-  "file": "jm-b06-019-connor-vs-zach.png"
+  "file": "jm-b06-019-connor-vs-zach-v2.png"
  },
  {
   "n": 20,
@@ -277,7 +278,7 @@
   "changes": "Traits list turned into concrete habits; $600 car payment example added",
   "check": "Math: $600 x 60 months = $36,000.",
   "slug": "rich-habits-are-boring",
-  "file": "jm-b06-020-rich-habits-are-boring.png"
+  "file": "jm-b06-020-rich-habits-are-boring-v2.png"
  },
  {
   "n": 21,
@@ -291,7 +292,7 @@
   "changes": "New visual idea and new $2,400 sample list; no gas",
   "check": "Talker Research/EarnIn survey: 48% spent in 48 hours; 52% cover groceries/necessities first, 48% bills due that week, 42% rent/credit cards.",
   "slug": "empty-pockets-day-2",
-  "file": "jm-b06-021-empty-pockets-day-2.png"
+  "file": "jm-b06-021-empty-pockets-day-2-v2.png"
  },
  {
   "n": 22,
@@ -305,7 +306,7 @@
   "changes": "Items changed from the original checklist (and differ from the Dec 26 post)",
   "check": "FSA use-it-or-lose-it with optional grace period/carryover is standard IRS rule. 1% of $50,000 = $500/yr = ~$19.23 per biweekly paycheck.",
   "slug": "5-money-moves-before-dec-31",
-  "file": "jm-b06-022-5-money-moves-before-dec-31.png"
+  "file": "jm-b06-022-5-money-moves-before-dec-31-v2.png"
  },
  {
   "n": 23,
@@ -347,7 +348,7 @@
   "changes": "Debt-free habits list already used Dec 7; this version focuses on keeping the old payment",
   "check": "Math: $450 x 12 = $5,400; x 48 = $21,600.",
   "slug": "the-car-is-paid-off",
-  "file": "jm-b06-025-the-car-is-paid-off.png"
+  "file": "jm-b06-025-the-car-is-paid-off-v2.png"
  },
  {
   "n": 26,
@@ -389,7 +390,7 @@
   "changes": "Quote reworded into Just Money's own line (no attribution to a real person); added budget/buffer/plan framework",
   "check": "No factual claims",
   "slug": "control-your-money",
-  "file": "jm-b06-028-control-your-money.png"
+  "file": "jm-b06-028-control-your-money-v2.png"
  },
  {
   "n": 29,
@@ -403,7 +404,7 @@
   "changes": "Metaphor kept; steps reworded; stat attributed in caption",
   "check": "Ramsey Solutions National Study of Millionaires: 8 of 10 invested in company 401(k). IRS 2026 IRA limit $7,500.",
   "slug": "be-a-crockpot",
-  "file": "jm-b06-029-be-a-crockpot.png"
+  "file": "jm-b06-029-be-a-crockpot-v2.png"
  },
  {
   "n": 30,
@@ -473,7 +474,7 @@
   "changes": "Comparison-panel format; limits added",
   "check": "IRS 2026 limits: 401(k) $24,500; IRA $7,500.",
   "slug": "401-k-vs-roth-ira",
-  "file": "jm-b06-034-401-k-vs-roth-ira.png"
+  "file": "jm-b06-034-401-k-vs-roth-ira-v2.png"
  },
  {
   "n": 35,
@@ -487,7 +488,7 @@
   "changes": "Short contrast turned into a habit list; 50%-of-raise rule added",
   "check": "No factual claims",
   "slug": "don-t-wait-for-money",
-  "file": "jm-b06-035-don-t-wait-for-money.png"
+  "file": "jm-b06-035-don-t-wait-for-money-v2.png"
  },
  {
   "n": 36,
@@ -529,7 +530,7 @@
   "changes": "Bad-week list saved for Dec 17 to avoid a duplicate; this version is a level ladder",
   "check": "No hard stats; 3 to 6 months is standard guidance",
   "slug": "emergency-fund-levels",
-  "file": "jm-b06-038-emergency-fund-levels.png"
+  "file": "jm-b06-038-emergency-fund-levels-v2.png"
  },
  {
   "n": 39,
@@ -543,7 +544,7 @@
   "changes": "Simplified with a $10,000 inflation example; emergency-fund caveat added",
   "check": "Math: $10,000 / 1.03^20 = $5,537 in today's purchasing power. Stocks beating inflation long term is historical, not guaranteed.",
   "slug": "poor-dad-vs-rich-dad-on-inflation",
-  "file": "jm-b06-039-poor-dad-vs-rich-dad-on-inflation.png"
+  "file": "jm-b06-039-poor-dad-vs-rich-dad-on-inflation-v2.png"
  },
  {
   "n": 40,
@@ -613,7 +614,7 @@
   "changes": "Pre-rich reframe saved for the Dec 17 text to avoid a same-week duplicate; this mindset post covers comparison spending",
   "check": "Math: $850 x 84 = $71,400. Payment is an example, not a cited average.",
   "slug": "the-neighbor-s-new-truck",
-  "file": "jm-b06-044-the-neighbor-s-new-truck.png"
+  "file": "jm-b06-044-the-neighbor-s-new-truck-v2.png"
  },
  {
   "n": 45,
@@ -627,7 +628,7 @@
   "changes": "Specific amounts and a stronger headline added; 'ER visit' changed to urgent care (more realistic for $250)",
   "check": "No hard stats; amounts are realistic examples.",
   "slug": "one-bad-week-away-from-debt",
-  "file": "jm-b06-045-one-bad-week-away-from-debt.png"
+  "file": "jm-b06-045-one-bad-week-away-from-debt-v2.png"
  },
  {
   "n": 46,
@@ -655,7 +656,7 @@
   "changes": "Credit score factors post kept for Dec 29; this one covers myths",
   "check": "myFICO: payment history 35%, amounts owed 30%, length 15%, new credit 10%, mix 10%. Soft inquiries don't affect scores (Experian).",
   "slug": "credit-score-myths",
-  "file": "jm-b06-047-credit-score-myths.png"
+  "file": "jm-b06-047-credit-score-myths-v2.png"
  },
  {
   "n": 48,
@@ -669,7 +670,7 @@
   "changes": "Unrealistic $2,000/mo video claim replaced with $200 target",
   "check": "Math: $200/mo at 8% for 20 yrs = $117,804. $2,000 at 22%: $100/mo = 26 months, $300/mo = 8 months.",
   "slug": "you-don-t-need-a-2-000-side-hustle",
-  "file": "jm-b06-048-you-don-t-need-a-2-000-side-hustle.png"
+  "file": "jm-b06-048-you-don-t-need-a-2-000-side-hustle-v2.png"
  },
  {
   "n": 49,
@@ -683,7 +684,7 @@
   "changes": "Two-panel $2,400 vs $1,250 version; last 48-hour post until Dec 28",
   "check": "Talker Research/EarnIn survey: 48% of paycheck spent within 48 hours. $2,400 x 48% = $1,152.",
   "slug": "payday-2-400",
-  "file": "jm-b06-049-payday-2-400.png"
+  "file": "jm-b06-049-payday-2-400-v2.png"
  },
  {
   "n": 50,
@@ -697,7 +698,7 @@
   "changes": "$1,000/90-day challenge saved for Dec 30; this is a no-spend-days challenge",
   "check": "Math: $25 x 2 x 52 = $2,600.",
   "slug": "2-no-spend-days-a-week",
-  "file": "jm-b06-050-2-no-spend-days-a-week.png"
+  "file": "jm-b06-050-2-no-spend-days-a-week-v2.png"
  },
  {
   "n": 51,
@@ -711,7 +712,7 @@
   "changes": "Single-item spotlight; full multi-item list saved for Jan 3. Doc's 2020 prices corrected with BLS data",
   "check": "BLS average prices via BLS-sourced trackers (cyclewatch.org Dec 4 2026): coffee $9.25/lb, +92.7% over 5 yrs; ground beef $6.75, +43.1%; whole chicken +33%; bread +22%; eggs +27.4%. ~40 cups/lb is a common estimate.",
   "slug": "coffee-5-years-ago-vs-now",
-  "file": "jm-b06-051-coffee-5-years-ago-vs-now.png"
+  "file": "jm-b06-051-coffee-5-years-ago-vs-now-v2.png"
  },
  {
   "n": 52,
@@ -725,7 +726,7 @@
   "changes": "Match math with formula variations and vesting note",
   "check": "Math: $3,000/yr ($250/mo) at 8% for 30 yrs = ~$372,600 monthly-compounded; ~$340k with annual deposits. Stated as 'around $340,000' (conservative).",
   "slug": "your-401-k-match-is-free-money",
-  "file": "jm-b06-052-your-401-k-match-is-free-money.png"
+  "file": "jm-b06-052-your-401-k-match-is-free-money-v2.png"
  },
  {
   "n": 53,
@@ -767,7 +768,7 @@
   "changes": "Two-method comparison with a three-card example",
   "check": "Method descriptions are standard; example rates illustrative and within current APR ranges.",
   "slug": "snowball-vs-avalanche",
-  "file": "jm-b06-055-snowball-vs-avalanche.png"
+  "file": "jm-b06-055-snowball-vs-avalanche-v2.png"
  },
  {
   "n": 56,
@@ -795,7 +796,7 @@
   "changes": "Same idea as Dec 6, reframed as a guaranteed return to avoid a repeat",
   "check": "Average card APR: Bankrate 19.71%, LendingTree new offers 23.96% (Nov/Oct 2026).",
   "slug": "paying-off-a-22-card",
-  "file": "jm-b06-057-paying-off-a-22-card.png"
+  "file": "jm-b06-057-paying-off-a-22-card-v2.png"
  },
  {
   "n": 58,
@@ -893,7 +894,7 @@
   "changes": "Debt-vs-investing idea already covered Dec 20; this card turns it into a full 5-step order",
   "check": "No hard stats; standard personal finance sequencing.",
   "slug": "the-money-order-of-operations",
-  "file": "jm-b06-064-the-money-order-of-operations.png"
+  "file": "jm-b06-064-the-money-order-of-operations-v2.png"
  },
  {
   "n": 65,
@@ -949,7 +950,7 @@
   "changes": "Doc's '17%' stat corrected to 38% (17% is only the credit-card-only subgroup); doc's 'more than a year / $100+' math corrected",
   "check": "The College Investor Holiday Debt Survey 2026: 38% still paying, 28% on a credit card (17% card only, 11% both). Math: $500 at 24%, min = 1% + interest with $25 floor: 26 months, $145 interest.",
   "slug": "38-of-americans-are-still-paying-off-las",
-  "file": "jm-b06-068-38-of-americans-are-still-paying-off-las.png"
+  "file": "jm-b06-068-38-of-americans-are-still-paying-off-las-v2.png"
  },
  {
   "n": 69,
@@ -991,7 +992,7 @@
   "changes": "Exact 2026 limits and the Roth catch-up rule added",
   "check": "IRS: 2026 401(k) $24,500; catch-up $8,000; ages 60 to 63 $11,250 (total $35,750). Roth catch-up for >$150,000 FICA wages (Placer County/Kiplinger summaries of IRS rules).",
   "slug": "ages-60-to-63",
-  "file": "jm-b06-071-ages-60-to-63.png"
+  "file": "jm-b06-071-ages-60-to-63-v2.png"
  },
  {
   "n": 72,
@@ -1005,7 +1006,7 @@
   "changes": "Habits-first already the text post today; this image covers income growth instead",
   "check": "Math: $55,000 x 5% = $2,750; / 12 = $229; x 10 = $27,500; $5 x 260 workdays = $1,300.",
   "slug": "ask-for-the-raise",
-  "file": "jm-b06-072-ask-for-the-raise.png"
+  "file": "jm-b06-072-ask-for-the-raise-v2.png"
  },
  {
   "n": 73,
@@ -1019,7 +1020,7 @@
   "changes": "Christmas Day check moved to Christmas Eve (holiday posts go out before the day)",
   "check": "The College Investor Holiday Debt Survey 2026: 38% still paying off last season.",
   "slug": "christmas-eve-check",
-  "file": "jm-b06-073-christmas-eve-check.png"
+  "file": "jm-b06-073-christmas-eve-check-v2.png"
  },
  {
   "n": 74,
@@ -1047,7 +1048,7 @@
   "changes": "Christmas check already image 1; this card is a post-Christmas plan, posted the day before",
   "check": "Unused gift card claim kept general ('billions'). Math: $100 - $40 = $60.",
   "slug": "december-26-plan",
-  "file": "jm-b06-075-december-26-plan.png"
+  "file": "jm-b06-075-december-26-plan-v2.png"
  },
  {
   "n": 76,
@@ -1103,7 +1104,7 @@
   "changes": "Adult gift rule saved for today's text; this card covers the kids' 4-gift rule",
   "check": "Math: $40 + $25 + $20 + $10 = $95.",
   "slug": "the-4-gift-rule-for-kids",
-  "file": "jm-b06-079-the-4-gift-rule-for-kids.png"
+  "file": "jm-b06-079-the-4-gift-rule-for-kids-v2.png"
  },
  {
   "n": 80,
@@ -1117,7 +1118,7 @@
   "changes": "Same concept as Dec 6 text, now as an image with yearly math",
   "check": "Math: $100 x 26 = $2,600; x 5 = $13,000.",
   "slug": "pay-yourself-first-100",
-  "file": "jm-b06-080-pay-yourself-first-100.png"
+  "file": "jm-b06-080-pay-yourself-first-100-v2.png"
  },
  {
   "n": 81,
@@ -1131,7 +1132,7 @@
   "changes": "Items changed from both the original and the Dec 11 post",
   "check": "AnnualCreditReport.com is the official free credit report site. FSA rules: use-it-or-lose-it with optional grace period/carryover (IRS).",
   "slug": "5-days-left-in-2026",
-  "file": "jm-b06-081-5-days-left-in-2026.png"
+  "file": "jm-b06-081-5-days-left-in-2026-v2.png"
  },
  {
   "n": 82,
@@ -1173,7 +1174,7 @@
   "changes": "Connor vs Zach already ran Dec 10; this debt post covers the minimum payment trap",
   "check": "Bankrate: $5,000 at 20% APR, minimum payments only = about 23 years and ~$7,723 interest (Bankrate minimum payment calculator, Nov 2026). Statement minimum-payment warning required under the CARD Act.",
   "slug": "the-minimum-payment-trap",
-  "file": "jm-b06-084-the-minimum-payment-trap.png"
+  "file": "jm-b06-084-the-minimum-payment-trap-v2.png"
  },
  {
   "n": 85,
@@ -1187,7 +1188,7 @@
   "changes": "Step order format; income limits and Roth 401(k) note added",
   "check": "IRS 2026: IRA $7,500 (+$1,100 catch-up); 401(k) $24,500; Roth phase-out $153k to $168k single.",
   "slug": "roth-vs-401-k-which-first",
-  "file": "jm-b06-085-roth-vs-401-k-which-first.png"
+  "file": "jm-b06-085-roth-vs-401-k-which-first-v2.png"
  },
  {
   "n": 86,
@@ -1383,7 +1384,7 @@
   "changes": "Goal menu with monthly math",
   "check": "Math: $1,000/12 = $83.33; /24 semimonthly checks = $41.67.",
   "slug": "your-one-money-goal-for-2027",
-  "file": "jm-b06-099-your-one-money-goal-for-2027.png"
+  "file": "jm-b06-099-your-one-money-goal-for-2027-v2.png"
  },
  {
   "n": 100,
@@ -1397,7 +1398,7 @@
   "changes": "Money date already ran Dec 20; this year-end mindset card is a net worth check",
   "check": "No hard stats",
   "slug": "year-end-net-worth-check",
-  "file": "jm-b06-100-year-end-net-worth-check.png"
+  "file": "jm-b06-100-year-end-net-worth-check-v2.png"
  },
  {
   "n": 101,
@@ -1411,7 +1412,7 @@
   "changes": "Year-end win-sharing card",
   "check": "No factual claims",
   "slug": "your-2026-money-win",
-  "file": "jm-b06-101-your-2026-money-win.png"
+  "file": "jm-b06-101-your-2026-money-win-v2.png"
  },
  {
   "n": 102,
@@ -1453,7 +1454,7 @@
   "changes": "'My 2027 rule' first-person framing rewritten as a general rule",
   "check": "No factual claims",
   "slug": "2027-rule-no-new-debt",
-  "file": "jm-b06-104-2027-rule-no-new-debt.png"
+  "file": "jm-b06-104-2027-rule-no-new-debt-v2.png"
  },
  {
   "n": 105,
@@ -1495,7 +1496,7 @@
   "changes": "$500/$1,000 buffer already posted Dec 20 and Jan 3 text; this card is automation math",
   "check": "Math: $25 x 26 = $650; $50 x 26 = $1,300; $100 x 26 = $2,600.",
   "slug": "automate-it",
-  "file": "jm-b06-107-automate-it.png"
+  "file": "jm-b06-107-automate-it-v2.png"
  },
  {
   "n": 108,
@@ -1565,7 +1566,7 @@
   "changes": "New habit set (different from Dec 10)",
   "check": "No hard stats",
   "slug": "rich-habits-are-boring-part-2",
-  "file": "jm-b06-112-rich-habits-are-boring-part-2.png"
+  "file": "jm-b06-112-rich-habits-are-boring-part-2-v2.png"
  },
  {
   "n": 113,
@@ -1607,7 +1608,7 @@
   "changes": "$1,000/90-day challenge ran Dec 30; this is a $5-a-day version",
   "check": "Math: $5 x 7 = $35; x 365 = $1,825; /12 = $152.",
   "slug": "5-a-day",
-  "file": "jm-b06-115-5-a-day.png"
+  "file": "jm-b06-115-5-a-day-v2.png"
  },
  {
   "n": 116,
@@ -1621,7 +1622,7 @@
   "changes": "Utilization example already on Dec 29; this card explains statement vs due date",
   "check": "myFICO: payment history 35%, amounts owed 30%. Issuers typically report statement balance; grace period typically 21+ days (CARD Act).",
   "slug": "statement-date-vs-due-date",
-  "file": "jm-b06-116-statement-date-vs-due-date.png"
+  "file": "jm-b06-116-statement-date-vs-due-date-v2.png"
  },
  {
   "n": 117,
@@ -1663,7 +1664,7 @@
   "changes": "3-step plan kept for today's text; this card explains index funds",
   "check": "S&P 500 = 500 large U.S. companies (standard definition). No return claims.",
   "slug": "index-funds-in-one-sentence",
-  "file": "jm-b06-119-index-funds-in-one-sentence.png"
+  "file": "jm-b06-119-index-funds-in-one-sentence-v2.png"
  },
  {
   "n": 120,
